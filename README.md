@@ -8,6 +8,7 @@ Báo cáo eLearning môn **Lập trình thiết bị di động**: trình bày C
 | **Sinh viên** | Cao Lê Huy Hoàng |
 | **MSSV** | 077206010722 |
 | **Môn học** | Lập trình thiết bị di động |
+| **GitHub** | <https://github.com/hoangclh0722-netizen/Networking-in-Flutter-Chuong12> |
 
 ## Cấu trúc repo
 
@@ -28,7 +29,8 @@ Báo cáo eLearning môn **Lập trình thiết bị di động**: trình bày C
 Yêu cầu: **Flutter** (đã chạy trên 3.47) và **Chrome**. API key đã có sẵn trong code nên chạy được ngay:
 
 ```
-cd code
+git clone https://github.com/hoangclh0722-netizen/Networking-in-Flutter-Chuong12.git
+cd Networking-in-Flutter-Chuong12/code
 flutter pub get
 flutter run -d chrome
 ```
