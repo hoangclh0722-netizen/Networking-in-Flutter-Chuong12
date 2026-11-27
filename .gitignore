@@ -1,0 +1,10 @@
+# API key (khong dua len GitHub)
+api_key.txt
+
+# Flutter build / file sinh tam
+build/
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+**/flutter/ephemeral/
+*.log
